@@ -1,0 +1,103 @@
+stt:
+  table: raw_stt
+  hash_columns:
+    - distributor_code
+    - salesman_code
+    - item_code
+    - calender
+    - stt_qty
+  columns:
+    - brand
+    - distributor_name
+    - distributor_code
+    - salesman_name
+    - salesman_code
+    - distributor_area
+    - item_code
+    - subcategory
+    - stt_measure
+    - calender
+    - stt_qty
+
+unconfirmed_invoices:
+  table: raw_uncf_invoices
+  hash_columns:
+    - distributor_code
+    - salesman_name
+    - inv_qty
+    - month_year
+    - subcategory
+  columns:
+    - brand
+    - distributor_code
+    - distributor_name
+    - salesman_name
+    - unconfirmed_invoices
+    - inv_qty
+    - month_year
+    - subcategory
+
+clstk:
+  table: raw_clstk
+  hash_columns:
+    - distributor_code
+    - salesman_code
+    - item_code
+    - calender
+    - clstk_qty
+  columns:
+    - brand
+    - distributor_name 
+    - distributor_code
+    - salesman_name
+    - salesman_code
+    - distributor_area
+    - item_code
+    - subcategory
+    - stt_measure
+    - calender
+    - clstk_qty
+    
+so:
+ table: raw_so
+ hash_columns:
+    - distributor_code
+    - subcategory
+    - distributor_area
+    - so_ctn
+    - so_date
+ columns:
+    - brand
+    - distributor_area
+    - distributor_name
+    - distributor_code
+    - subcategory
+    - so_ctn
+    - so_date
+
+pend_so:
+  table: raw_pend_so
+  hash_columns:
+    - distributor_code
+    - subcategory
+    - pend_so_ctn
+  columns:
+    - brand
+    - distributor_code
+    - distributor_name
+    - subcategory
+    - pend_so_ctn
+
+l3m_stt:
+  table: raw_l3m_stt
+  hash_columns:
+    - distributor_code
+    - subcategory
+    - stt_qty
+  columns:
+    - brand
+    - distributor_name
+    - distributor_code
+    - subcategory
+    - stt_qty
+    - month_year
